@@ -3,147 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seblak Instan Merah Membara</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
-    <style>
-        body {
-            margin: 0;
-            font-family: 'Montserrat', Arial, sans-serif;
-            background: #ffebeb;
-            color: #570101;
-        }
-        header {
-            background: linear-gradient(90deg, #ff2e2e 60%, #ff5151 100%);
-            color: #fff;
-            padding: 40px 0 30px 0;
-            text-align: center;
-        }
-        h1 {
-            margin: 0;
-            font-size: 3em;
-            letter-spacing: 2px;
-            text-shadow: 1px 2px 8px #b80000;
-        }
-        .tagline {
-            font-size: 1.2em;
-            margin-top: 10px;
-            margin-bottom: 0;
-            letter-spacing: 1px;
-        }
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            background: #fff;
-            border-radius: 14px;
-            box-shadow: 0 6px 28px 0 rgba(200,0,0,0.14);
-            padding: 2em 2.2em;
-        }
-        .desc {
-            font-size: 1.18em;
-            line-height: 1.7;
-            margin-bottom: 30px;
-        }
-        .cta-btn {
-            background: #d90000;
-            color: #fff;
-            font-size: 1.2em;
-            padding: 16px 38px;
-            border: none;
-            border-radius: 35px;
-            cursor: pointer;
-            box-shadow: 0 4px 16px #9800002c;
-            transition: background 0.2s;
-        }
-        .cta-btn:hover {
-            background: #b00000;
-        }
-        .produk {
-            display: flex;
-            gap: 28px;
-            align-items: center;
-            flex-wrap: wrap;
-            justify-content: center;
-            margin-top: 34px;
-        }
-        .produk-img {
-            width: 220px;
-            border-radius: 12px;
-            box-shadow: 0 3px 14px #b9020245;
-            background: #ffe3e3;
-        }
-        .testimoni-section {
-            margin-top: 48px;
-        }
-        .testimoni-title {
-            font-size: 1.4em;
-            color: #c30000;
-            margin-bottom: 18px;
-            font-weight: bold;
-        }
-        .testimoni-list {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        .testimoni {
-            background: #fff2f2;
-            border-left: 5px solid #ff2e2e;
-            padding: 14px 20px;
-            border-radius: 8px;
-            color: #990000;
-        }
-        footer {
-            text-align: center;
-            margin-top: 50px;
-            padding: 20px 0;
-            background: #ff2e2e;
-            color: #fff;
-        }
-        @media (max-width: 650px) {
-            .produk {
-                flex-direction: column;
-            }
-            .container {
-                padding: 1em 0.5em;
-            }
-        }
-    </style>
+    <title>Seblak Kak Ross – Nikmatnya Bikin Nagih!</title>
+    <meta name="description" content="Cobain Seblak Kak Ross, seblak viral yang bikin nagih! Pedas, gurih, dan super lengkap toppingnya. Pesan sekarang sebelum kehabisan!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Quicksand:wght@500&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Seblak Instan Merah Membara</h1>
-        <p class="tagline">Pedasnya Bikin Nagih, Praktis & Siap Santap di Mana Saja!</p>
-    </header>
-    <div class="container">
-        <div class="produk">
-            <img src="https://images.unsplash.com/photo-1519864600265-abb214c6e84b?auto=format&fit=crop&w=400&q=80" alt="Seblak Instan" class="produk-img">
-            <div>
-                <div class="desc">
-                    Nikmati sensasi seblak Bandung yang otentik, kini hadir dalam kemasan praktis instan! Dibuat dari bahan-bahan berkualitas dengan level pedas yang bisa dipilih sesuai selera.<br>
-                    <br>
-                    <strong>Tersedia varian:</strong> Original, Super Pedas, Ceker, dan Seafood.
-                    <ul>
-                        <li>Siap saji hanya dalam 5 menit!</li>
-                        <li>Cocok untuk bekal, ngumpul bareng teman, atau camilan di rumah.</li>
-                        <li>Bahan fresh, tanpa pengawet berbahaya.</li>
-                    </ul>
-                </div>
-                <button class="cta-btn" onclick="window.location.href='https://wa.me/628123456789'">
-                    Pesan Sekarang via WhatsApp
-                </button>
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Seblak Kak Ross 🍜🔥</h1>
+            <p class="subtitle">Seblak viral bikin nagih! <span class="highlight">Pedasnya Nampol, Isiannya Melimpah!</span></p>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?fit=crop&w=700&q=80" alt="Seblak Lezat" class="hero-img">
+            <a href="#order" class="cta-btn pulse">Pesan Sekarang</a>
+            <div class="hero-testimoni">
+                <div>⭐ 4.9/5 dari 1000+ pembeli</div>
+                <div>“Seblak terenak! Ga cukup semangkok!” – @mahasiswi.gemar.seblak</div>
             </div>
         </div>
-        <div class="testimoni-section">
-            <div class="testimoni-title">Testimoni Pelanggan</div>
-            <div class="testimoni-list">
-                <div class="testimoni">"Pedasnya pas, rasanya benar-benar kayak seblak Bandung asli. Praktis banget tinggal seduh!"<br><b>- Anisa, Jakarta</b></div>
-                <div class="testimoni">"Cocok buat yang suka camilan pedas. Paket ekonomis dan rasanya mantap!"<br><b>- Rizky, Bandung</b></div>
-                <div class="testimoni">"Baru kali ini nemu seblak instan yang isian melimpah. Anak kos pasti suka!"<br><b>- Dika, Surabaya</b></div>
+    </section>
+
+    <section class="feature">
+        <h2>Kenapa Harus Seblak Kak Ross?</h2>
+        <div class="features">
+            <div class="feature-card">
+                <img src="assets/spicy.svg" alt="" class="icon">
+                <p><b>Level Pedas Sesuai Selera</b><br>Bebas pilih, dari gurih hingga super pedas!</p>
+            </div>
+            <div class="feature-card">
+                <img src="assets/topping.svg" alt="" class="icon">
+                <p><b>Topping Komplit</b><br>Ceker, bakso, kerupuk, makaroni, siomay, dan masih banyak lagi!</p>
+            </div>
+            <div class="feature-card">
+                <img src="assets/fast.svg" alt="" class="icon">
+                <p><b>Fresh & Cepat</b><br>Dimasak langsung setelah dipesan. Nikmatnya selalu fresh!</p>
             </div>
         </div>
-    </div>
+    </section>
+
+    <section class="testimoni">
+        <h2>Kata Mereka</h2>
+        <div class="testimoni-list">
+            <div class="testi-card">
+                <img src="assets/user1.jpg" alt="Pelanggan 1">
+                <blockquote>“Beli lagi, beli lagi! Seblaknya benar-benar mantul dan fresh banget.”</blockquote>
+                <div class="name">@foodietangerang</div>
+            </div>
+            <div class="testi-card">
+                <img src="assets/user2.jpg" alt="Pelanggan 2">
+                <blockquote>“Level pedasnya bisa pilih, best banget buat yang suka pedes! Topping juga melimpah.”</blockquote>
+                <div class="name">@ayuseblak</div>
+            </div>
+            <div class="testi-card">
+                <img src="assets/user3.jpg" alt="Pelanggan 3">
+                <blockquote>“Recommended. Cepat sampai, porsi banyak, harga ramah di kantong!”</blockquote>
+                <div class="name">@samseblak</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order" id="order">
+        <h2>Segera Pesan!</h2>
+        <p><b>Bisa pesan via WhatsApp:</b></p>
+        <a class="wa-btn" href="https://wa.me/6281234567890?text=Hai%20Kak%20Ross%2C%20Aku%20mau%20pesan%20Seblaknya%20dong%21%20" target="_blank">Pesan di WhatsApp</a>
+        <p>atau kunjungi akun TikTok kami:</p>
+        <a href="https://www.tiktok.com/@seblak.kak.ross" target="_blank" class="tt-btn">@seblak.kak.ross</a>
+        <p class="limited-stock"><b>⚡ Stok terbatas setiap hari! Jangan sampai kehabisan! ⚡</b></p>
+    </section>
     <footer>
-        &copy; 2025 Seblak Instan Merah Membara – Kenikmatan Pedas Praktis Setiap Saat
+        <div>&copy; 2025 Seblak Kak Ross</div>
     </footer>
 </body>
 </html>
